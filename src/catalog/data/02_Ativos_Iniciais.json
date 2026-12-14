@@ -1,0 +1,461 @@
+[
+  {
+    "ticker": "BNCO4",
+    "name": "Banco Central Sul",
+    "kind": "acoes",
+    "price": 1500,
+    "divMicro": 10000,
+    "source": "APD-01",
+    "sector": "bancos",
+    "anchorPrice": 1500,
+    "cotacao_inicial_brl": 15,
+    "provento_mensal_unitario_brl": 0.1,
+    "dy_mensal_percentual": 0.6666666666666667,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "BFED3",
+    "name": "Banco Federal",
+    "kind": "acoes",
+    "price": 2000,
+    "divMicro": 20000,
+    "source": "APD-02",
+    "sector": "bancos",
+    "anchorPrice": 2000,
+    "cotacao_inicial_brl": 20,
+    "provento_mensal_unitario_brl": 0.2,
+    "dy_mensal_percentual": 1,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "COMB3",
+    "name": "CombustBras",
+    "kind": "acoes",
+    "price": 2500,
+    "divMicro": 10000,
+    "source": "APD-03",
+    "sector": "commodities",
+    "anchorPrice": 2500,
+    "cotacao_inicial_brl": 25,
+    "provento_mensal_unitario_brl": 0.1,
+    "dy_mensal_percentual": 0.4,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "UNIB4",
+    "name": "UniBank",
+    "kind": "acoes",
+    "price": 3000,
+    "divMicro": 25000,
+    "source": "APD-05",
+    "sector": "bancos",
+    "anchorPrice": 3000,
+    "cotacao_inicial_brl": 30,
+    "provento_mensal_unitario_brl": 0.25,
+    "dy_mensal_percentual": 0.8333333333333334,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "TPRS4",
+    "name": "TorresPower",
+    "kind": "acoes",
+    "price": 3000,
+    "divMicro": 30000,
+    "source": "APD-06",
+    "sector": "eletricas",
+    "anchorPrice": 3000,
+    "cotacao_inicial_brl": 30,
+    "provento_mensal_unitario_brl": 0.3,
+    "dy_mensal_percentual": 1,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "IBER11",
+    "name": "Banco Ibérico",
+    "kind": "acoes",
+    "price": 3000,
+    "divMicro": 20000,
+    "source": "APD-07",
+    "sector": "bancos",
+    "anchorPrice": 3000,
+    "cotacao_inicial_brl": 30,
+    "provento_mensal_unitario_brl": 0.2,
+    "dy_mensal_percentual": 0.6666666666666667,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "SGRD3",
+    "name": "SeguraVida",
+    "kind": "acoes",
+    "price": 3000,
+    "divMicro": 25000,
+    "source": "APD-09",
+    "sector": "seguros",
+    "anchorPrice": 3000,
+    "cotacao_inicial_brl": 30,
+    "provento_mensal_unitario_brl": 0.25,
+    "dy_mensal_percentual": 0.8333333333333334,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "PETN4",
+    "name": "PetroNação",
+    "kind": "acoes",
+    "price": 6840,
+    "divMicro": 65000,
+    "source": "APD-13",
+    "sector": "commodities",
+    "anchorPrice": 6840,
+    "cotacao_inicial_brl": 68.4,
+    "provento_mensal_unitario_brl": 0.65,
+    "dy_mensal_percentual": 0.9502923976608187,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "ALTA11",
+    "name": "AltaLinhas",
+    "kind": "acoes",
+    "price": 4445,
+    "divMicro": 40000,
+    "source": "APD-14",
+    "sector": "eletricas",
+    "anchorPrice": 4445,
+    "cotacao_inicial_brl": 44.45,
+    "provento_mensal_unitario_brl": 0.4,
+    "dy_mensal_percentual": 0.8998875140607424,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "EMEG4",
+    "name": "EnergMega",
+    "kind": "acoes",
+    "price": 1580,
+    "divMicro": 15000,
+    "source": "APD-17",
+    "sector": "eletricas",
+    "anchorPrice": 1580,
+    "cotacao_inicial_brl": 15.8,
+    "provento_mensal_unitario_brl": 0.15,
+    "dy_mensal_percentual": 0.949367088607595,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "CRIP11",
+    "name": "CRIPapel FII",
+    "kind": "fiis",
+    "price": 2349,
+    "divMicro": 28188,
+    "source": "FII-01",
+    "sector": "papel",
+    "anchorPrice": 2349,
+    "cotacao_inicial_brl": 23.49,
+    "provento_mensal_unitario_brl": 0.28188,
+    "dy_mensal_percentual": 1.2,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "RCBI11",
+    "name": "RecebImob FII",
+    "kind": "fiis",
+    "price": 5850,
+    "divMicro": 70000,
+    "source": "FII-02",
+    "sector": "papel",
+    "anchorPrice": 5850,
+    "cotacao_inicial_brl": 58.5,
+    "provento_mensal_unitario_brl": 0.7,
+    "dy_mensal_percentual": 1.1965811965811965,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "LAJC11",
+    "name": "LajesCorp FII",
+    "kind": "fiis",
+    "price": 925,
+    "divMicro": 10000,
+    "source": "FII-03",
+    "sector": "lajes",
+    "anchorPrice": 925,
+    "cotacao_inicial_brl": 9.25,
+    "provento_mensal_unitario_brl": 0.1,
+    "dy_mensal_percentual": 1.0810810810810811,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "CRIR11",
+    "name": "CRIRenda FII",
+    "kind": "fiis",
+    "price": 8304,
+    "divMicro": 99648,
+    "source": "FII-04",
+    "sector": "papel",
+    "anchorPrice": 8304,
+    "cotacao_inicial_brl": 83.04,
+    "provento_mensal_unitario_brl": 0.99648,
+    "dy_mensal_percentual": 1.2,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "AGRI11",
+    "name": "AgroCred FII",
+    "kind": "fiis",
+    "price": 9530,
+    "divMicro": 114360,
+    "source": "FII-05",
+    "sector": "agro",
+    "anchorPrice": 9530,
+    "cotacao_inicial_brl": 95.3,
+    "provento_mensal_unitario_brl": 1.1436,
+    "dy_mensal_percentual": 1.2,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "TERR11",
+    "name": "TerraCred FII",
+    "kind": "fiis",
+    "price": 9498,
+    "divMicro": 100000,
+    "source": "FII-06",
+    "sector": "agro",
+    "anchorPrice": 9498,
+    "cotacao_inicial_brl": 94.98,
+    "provento_mensal_unitario_brl": 1,
+    "dy_mensal_percentual": 1.052853232259423,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "LOGP11",
+    "name": "LogPrime FII",
+    "kind": "fiis",
+    "price": 10400,
+    "divMicro": 80000,
+    "source": "FII-07",
+    "sector": "logistica",
+    "anchorPrice": 10400,
+    "cotacao_inicial_brl": 104,
+    "provento_mensal_unitario_brl": 0.8,
+    "dy_mensal_percentual": 0.7692307692307693,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "GRDM11",
+    "name": "Guardian Mix FII",
+    "kind": "fiis",
+    "price": 844,
+    "divMicro": 8000,
+    "source": "FII-08",
+    "sector": "hibrido",
+    "anchorPrice": 844,
+    "cotacao_inicial_brl": 8.44,
+    "provento_mensal_unitario_brl": 0.08,
+    "dy_mensal_percentual": 0.9478672985781991,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "GALP11",
+    "name": "Galpão Renda FII",
+    "kind": "fiis",
+    "price": 1026,
+    "divMicro": 10000,
+    "source": "FII-09",
+    "sector": "logistica",
+    "anchorPrice": 1026,
+    "cotacao_inicial_brl": 10.26,
+    "provento_mensal_unitario_brl": 0.1,
+    "dy_mensal_percentual": 0.9746588693957114,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "HOSP11",
+    "name": "HospRenda FII",
+    "kind": "fiis",
+    "price": 28300,
+    "divMicro": 251000,
+    "source": "FII-10",
+    "sector": "hospital",
+    "anchorPrice": 28300,
+    "cotacao_inicial_brl": 283,
+    "provento_mensal_unitario_brl": 2.51,
+    "dy_mensal_percentual": 0.8869257950530036,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "URBR11",
+    "name": "UrbanRenda FII",
+    "kind": "fiis",
+    "price": 13290,
+    "divMicro": 95000,
+    "source": "FII-11",
+    "sector": "outros",
+    "anchorPrice": 13290,
+    "cotacao_inicial_brl": 132.9,
+    "provento_mensal_unitario_brl": 0.95,
+    "dy_mensal_percentual": 0.7148231753197893,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "SHOP11",
+    "name": "ShopCenter FII",
+    "kind": "fiis",
+    "price": 9590,
+    "divMicro": 55000,
+    "source": "FII-12",
+    "sector": "shoppings",
+    "anchorPrice": 9590,
+    "cotacao_inicial_brl": 95.9,
+    "provento_mensal_unitario_brl": 0.55,
+    "dy_mensal_percentual": 0.5735140771637122,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "VARE11",
+    "name": "VarejoFund FII",
+    "kind": "fiis",
+    "price": 9180,
+    "divMicro": 93000,
+    "source": "FII-13",
+    "sector": "hibrido",
+    "anchorPrice": 9180,
+    "cotacao_inicial_brl": 91.8,
+    "provento_mensal_unitario_brl": 0.93,
+    "dy_mensal_percentual": 1.0130718954248366,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "FGRO11",
+    "name": "FundAgro FII",
+    "kind": "fiis",
+    "price": 983,
+    "divMicro": 11796,
+    "source": "FII-14",
+    "sector": "agro",
+    "anchorPrice": 983,
+    "cotacao_inicial_brl": 9.83,
+    "provento_mensal_unitario_brl": 0.11796,
+    "dy_mensal_percentual": 1.2,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "MALP11",
+    "name": "MallPrime FII",
+    "kind": "fiis",
+    "price": 11080,
+    "divMicro": 92000,
+    "source": "FII-15",
+    "sector": "shoppings",
+    "anchorPrice": 11080,
+    "cotacao_inicial_brl": 110.8,
+    "provento_mensal_unitario_brl": 0.92,
+    "dy_mensal_percentual": 0.8303249097472925,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "RMIX11",
+    "name": "RendaMix FII",
+    "kind": "fiis",
+    "price": 956,
+    "divMicro": 11472,
+    "source": "FII-16",
+    "sector": "hibrido",
+    "anchorPrice": 956,
+    "cotacao_inicial_brl": 9.56,
+    "provento_mensal_unitario_brl": 0.11472,
+    "dy_mensal_percentual": 1.2,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  },
+  {
+    "ticker": "LOGM11",
+    "name": "LogMaster FII",
+    "kind": "fiis",
+    "price": 15790,
+    "divMicro": 110000,
+    "source": "FII-17",
+    "sector": "logistica",
+    "anchorPrice": 15790,
+    "cotacao_inicial_brl": 157.9,
+    "provento_mensal_unitario_brl": 1.1,
+    "dy_mensal_percentual": 0.6966434452184928,
+    "unidades": {
+      "price": "centavos inteiros",
+      "divMicro": "1/100000 BRL"
+    }
+  }
+]

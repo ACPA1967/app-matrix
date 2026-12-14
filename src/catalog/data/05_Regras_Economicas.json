@@ -1,0 +1,7 @@
+{
+  "version": 13,
+  "description": "Simulação educativa: cada passagem por Pagamento representa um mês financeiro. As cotações entre cartas oscilam até 5% da última referência; segundos de tela não representam meses. Eventos alteram a referência e podem revisar proventos.",
+  "distributions": "Ações usam uma estimativa mensal equivalente de proventos recorrentes, não uma promessa de pagamento mensal. DY = provento mensal por unidade ÷ cotação. Preço médio é apenas o custo do jogador.",
+  "calibration": "Para evitar renda recorrente artificial, o jogo revisa o provento em cenários extremos: até 2,85% mensais para ações e 1,425% para FIIs na referência do evento. A oscilação de até 5% mantém os FIIs abaixo de 1,5%. São limites de calibragem do jogo, não limites do mercado real.",
+  "tax": "Regra educativa mantida: 15% sobre lucro após compensação de prejuízos, para ações e FIIs. Não corresponde à legislação tributária real."
+}

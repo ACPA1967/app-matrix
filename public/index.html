@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Matrix Financeira • Dividendos</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- Faixa Bloomberg Compacta (45px) -->
+  <header id="ticker-bar" class="ticker-bar hidden" aria-label="Faixa de cotações do mercado">
+    <div class="ticker-badge">MERCADO</div>
+    <div class="ticker-viewport" id="ticker-viewport">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+    <button type="button" id="ticker-pause-btn" class="ticker-pause-btn" aria-pressed="false" title="Pausar ou retomar rolagem visual">
+      ⏸ Pausar
+    </button>
+  </header>
+
+  <!-- Tela 1: Portal Inicial / Entrada via QR Code -->
+  <main id="screen-landing" class="screen-container">
+    <div class="landing-card">
+      <div class="brand-header">
+        <span class="brand-pill">IMERSÃO DE EDUCAÇÃO FINANCEIRA</span>
+        <h1>MATRIX FINANCEIRA <span class="gold-accent">DIVIDENDOS</span></h1>
+        <p class="subtitle">Simulação presencial multiplayer • Renda passiva acima das despesas mensais</p>
+      </div>
+
+      <div id="landing-mode-select" class="landing-grid">
+        <section class="panel-box cyan-border">
+          <h2>Entrar como Participante</h2>
+          <p class="muted">Escaneie o QR Code projetado ou informe o código da sala e seu nome para receber sua vaga e profissão.</p>
+          <form id="join-form" class="stack-form">
+            <label for="join-invite-code">Código do Evento</label>
+            <input id="join-invite-code" name="inviteCode" type="text" placeholder="Ex.: A1B2C3D4E5" autocomplete="off" required />
+
+            <label for="join-player-name">Seu Nome</label>
+            <input id="join-player-name" name="name" type="text" placeholder="Digite seu nome completo" maxlength="40" required />
+
+            <div id="join-room-status" class="info-banner hidden"></div>
+            <div id="join-error" class="error-banner hidden"></div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Entrar na Imersão</button>
+          </form>
+        </section>
+
+        <section class="panel-box gold-border">
+          <h2>Conduzir como Apresentador</h2>
+          <p class="muted">Crie uma nova sala para 1 a 50 participantes individuais, projete o tabuleiro e controle as rodadas.</p>
+          <form id="create-room-form" class="stack-form">
+            <label for="create-max-players">Número de Vagas (1 a 50)</label>
+            <input id="create-max-players" name="maxPlayers" type="number" min="1" max="50" value="50" required />
+
+            <div id="create-error" class="error-banner hidden"></div>
+            <button type="submit" class="btn btn-gold btn-lg">Criar Nova Sala</button>
+          </form>
+
+          <div id="resume-presenter-box" class="resume-box hidden">
+            <hr class="divider" />
+            <p class="small-label">Sala ativa salva neste navegador:</p>
+            <button type="button" id="resume-presenter-btn" class="btn btn-outline">Retomar Painel do Apresentador</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Tela 2: Painel do Apresentador + Modo Projeção -->
+  <section id="screen-presenter" class="screen-container hidden">
+    <div class="presenter-topbar">
+      <div class="presenter-title">
+        <span class="gold-tag">PAINEL DO APRESENTADOR</span>
+        <strong>Sala <span id="pres-room-id">—</span></strong>
+        <span class="status-pill" id="pres-room-status">Entradas Abertas</span>
+      </div>
+      <div class="presenter-actions-top">
+        <button type="button" id="btn-show-qr" class="btn btn-cyan">QR Code de Entrada</button>
+        <button type="button" id="btn-project-qr" class="btn btn-gold">Projetar QR Grande</button>
+        <button type="button" id="btn-copy-link" class="btn btn-outline">Copiar Link Único</button>
+        <button type="button" id="btn-toggle-projector" class="btn btn-outline">Modo Projeção</button>
+        <button type="button" id="btn-toggle-entries" class="btn btn-outline">Fechar Novas Entradas</button>
+        <button type="button" id="btn-end-event" class="btn btn-copper">Encerrar Evento</button>
+      </div>
+    </div>
+
+    <div id="pres-feedback" class="info-banner hidden"></div>
+
+    <div class="presenter-layout">
+      <!-- Coluna Esquerda: Controles de Rodada, Dados e Participantes -->
+      <aside class="presenter-sidebar">
+        <div class="panel-box gold-border">
+          <div class="row-between">
+            <span class="gold-tag">PEÃO COMPARTILHADO</span>
+            <span>Rodada <strong id="pres-round">0</strong></span>
+          </div>
+          <div class="square-indicator">
+            Casa atual: <strong id="pres-square-name">INÍCIO</strong>
+            <span class="badge" id="pres-square-cat">INICIO</span>
+          </div>
+
+          <div class="dice-box">
+            <div class="dice-display" id="pres-dice-display">
+              <span class="die">🎲</span>
+              <span class="die">🎲</span>
+              <span class="die">🎲</span>
+            </div>
+            <div id="pres-move-note" class="move-note hidden"></div>
+            <button type="button" id="btn-roll-dice" class="btn btn-primary btn-block">Lançar 3 Dados e Mover</button>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="card-controls">
+            <label for="pres-card-category">Categoria do Sorteio</label>
+            <select id="pres-card-category">
+              <option value="acoes">APD (Ações)</option>
+              <option value="fiis">FIIs (Fundos Imobiliários)</option>
+              <option value="fatos">FATOS</option>
+              <option value="coringa">CORINGA</option>
+              <option value="bens">BENS MATERIAIS</option>
+              <option value="miscelania">MISCELÂNEA</option>
+              <option value="auditoria">AUDITORIA</option>
+            </select>
+            <div class="btn-row">
+              <button type="button" id="btn-draw-card" class="btn btn-gold">Sortear Carta</button>
+              <button type="button" id="btn-close-round" class="btn btn-outline">Encerrar Rodada</button>
+            </div>
+            <div id="pres-undecided-info" class="small-muted"></div>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="scenario-controls">
+            <label for="pres-market-scenario">Cenário do Mercado Simulado (±5% da referência)</label>
+            <div class="btn-row">
+              <select id="pres-market-scenario">
+                <option value="lateral">Lateral</option>
+                <option value="alta">Alta</option>
+                <option value="queda">Queda</option>
+                <option value="alta_forte">Alta Forte</option>
+                <option value="queda_forte">Queda Forte</option>
+                <option value="ciclos">Ciclos</option>
+              </select>
+              <button type="button" id="btn-apply-scenario" class="btn btn-cyan">Aplicar</button>
+            </div>
+          </div>
+
+          <hr class="divider" />
+          <div class="btn-row">
+            <button type="button" id="btn-undo" class="btn btn-outline btn-sm">Desfazer Último</button>
+          </div>
+        </div>
+
+        <div class="panel-box cyan-border">
+          <div class="row-between">
+            <h3>Participantes (<span id="pres-present-count">0</span>/<span id="pres-total-count">0</span>)</h3>
+            <span class="small-muted">Vagas: <span id="pres-max-players">50</span></span>
+          </div>
+          <div id="pres-players-list" class="players-list"></div>
+        </div>
+      </aside>
+
+      <!-- Área Principal: Tabuleiro Interativo + Carta Ativa -->
+      <div class="presenter-main">
+        <div class="board-wrapper" id="board-wrapper">
+          <img src="/assets/board/Tabuleiro_Oficial.png" alt="Tabuleiro Oficial Matrix Financeira Dividendos" class="board-image" id="board-image" />
+          <div id="board-hotspots" class="board-hotspots"></div>
+          <div id="shared-pawn" class="shared-pawn" title="Peão Compartilhado">
+            <span class="pawn-core">♟</span>
+          </div>
+        </div>
+
+        <!-- Preview / Carta Liberada no Painel -->
+        <div id="pres-card-stage" class="panel-box gold-border hidden"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tela 3: Demonstrativo Mobile/Desktop do Participante -->
+  <section id="screen-player" class="screen-container hidden">
+    <div class="player-header">
+      <div>
+        <span class="brand-pill">MATRIX FINANCEIRA • DIVIDENDOS</span>
+        <div class="player-identity">
+          <strong id="plr-name">Participante</strong>
+          <span class="prof-badge" id="plr-profession">Profissão</span>
+        </div>
+      </div>
+      <div class="player-header-actions">
+        <button type="button" id="btn-print-statement" class="btn btn-outline btn-sm no-print">Imprimir</button>
+      </div>
+    </div>
+
+    <!-- Banner de Dívida Obrigatória Pendente -->
+    <div id="plr-debt-banner" class="debt-banner hidden"></div>
+
+    <!-- Banner de Oferta / Evento da Rodada -->
+    <div id="plr-event-banner" class="event-banner hidden">
+      <div class="event-banner-text">
+        <span class="gold-tag" id="plr-evt-tag">EVENTO</span>
+        <strong id="plr-evt-title">Carta da rodada</strong>
+        <p id="plr-evt-summary" class="small-muted"></p>
+      </div>
+      <div class="event-banner-btns">
+        <button type="button" id="btn-open-card-modal" class="btn btn-gold btn-sm">Ver Carta</button>
+        <button type="button" id="btn-go-decision" class="btn btn-primary btn-sm">Decidir Agora</button>
+      </div>
+    </div>
+
+    <!-- Abas de Navegação Mobile/Desktop -->
+    <nav class="player-tabs no-print" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="tab-demonstrativo">Demonstrativo</button>
+      <button type="button" class="tab-btn" data-tab="tab-operar">Comprar / Vender</button>
+      <button type="button" class="tab-btn" data-tab="tab-bens">Bens (<span id="plr-goods-badge">0</span>)</button>
+      <button type="button" class="tab-btn" data-tab="tab-evolucao">Evolução</button>
+    </nav>
+
+    <!-- ABA 1: DEMONSTRATIVO FINANCEIRO COMPLETO -->
+    <div id="tab-demonstrativo" class="tab-panel active">
+      <div class="statement-grid">
+        <!-- Coluna Esquerda: Fontes de Renda (Ciano) -->
+        <div class="panel-box cyan-border">
+          <h2 class="section-title cyan-text">FONTES DE RENDA R$ • FLUXO DE CAIXA DOS ATIVOS</h2>
+          <div class="ledger-table">
+            <div class="ledger-row">
+              <span>SALÁRIO</span>
+              <span class="code-badge cyan">A</span>
+              <strong id="val-salary-a">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>JUROS / POUPANÇA - CDB</span>
+              <span class="code-badge cyan">B</span>
+              <strong id="val-interest-b">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>DIVIDENDO MENSAL EQUIVALENTE</span>
+              <span class="code-badge cyan">C</span>
+              <strong id="val-dividends-c">R$ 0,00</strong>
+            </div>
+            <div class="ledger-note">
+              Recebimentos eventuais: Abono <strong id="val-abono-info">R$ 0,00</strong> • Férias <strong id="val-ferias-info">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row highlight-cyan">
+              <span>RENDA PASSIVA TOTAL (B + C)</span>
+              <span class="code-badge cyan">D</span>
+              <strong id="val-passive-d">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row highlight-cyan">
+              <span>TOTAL DE RENDA (A + D)</span>
+              <span class="code-badge cyan">E</span>
+              <strong id="val-total-income-e">R$ 0,00</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Fontes de Despesa (Cobre) -->
+        <div class="panel-box copper-border">
+          <h2 class="section-title copper-text">FONTES DE DESPESA R$ • FLUXO DE CAIXA DOS PASSIVOS</h2>
+          <div class="ledger-table">
+            <div class="ledger-row">
+              <span>IMPOSTO DE RENDA</span>
+              <strong id="val-exp-ir">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>INSS</span>
+              <strong id="val-exp-inss">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>SERVIÇOS</span>
+              <strong id="val-exp-servicos">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>CUSTO MENSAL COM ALIMENTAÇÃO</span>
+              <strong id="val-exp-alimentacao">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>CARTÃO DE CRÉDITO</span>
+              <strong id="val-exp-cartao">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row">
+              <span>CUSTO MENSAL COM VEÍCULO(S)</span>
+              <strong id="val-exp-veiculos">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row" id="row-exp-misc">
+              <span>MISCELÂNEA</span>
+              <strong id="val-exp-misc">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row" id="row-exp-deps">
+              <span id="label-exp-deps">DEPENDENTES: 0 × R$ 0,00</span>
+              <strong id="val-exp-deps">R$ 0,00</strong>
+            </div>
+            <div class="ledger-row highlight-copper">
+              <span>TOTAL DE DESPESAS</span>
+              <span class="code-badge copper">F</span>
+              <strong id="val-total-expenses-f">R$ 0,00</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fluxo de Caixa Total (G = E - F) e Meta de Liberdade Financeira -->
+      <div class="cashflow-banner">
+        <div class="cashflow-main">
+          <span class="code-badge gold">G</span>
+          <div>
+            <div class="cashflow-title">FLUXO DE CAIXA MENSAL (E − F)</div>
+            <div class="small-muted">Creditado no caixa ao passar ou parar em Pagamento</div>
+          </div>
+          <strong class="cashflow-value" id="val-cashflow-g">R$ 0,00</strong>
+        </div>
+        <div class="goal-progress">
+          <div class="row-between">
+            <span>Meta: Renda Passiva (D) &gt; Despesas Totais (F)</span>
+            <strong id="goal-pct-label">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="goal-progress-bar" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Caixa Disponível e Contas de Renda Fixa -->
+      <div id="section-cash-accounts" class="accounts-grid">
+        <div class="panel-box gold-border">
+          <div class="row-between">
+            <h3 class="gold-text">CAIXA DISPONÍVEL</h3>
+            <strong class="big-money" id="val-caixa">R$ 0,00</strong>
+          </div>
+          <p class="small-muted">Pagamentos, abono, férias, heranças e vendas entram no caixa. Transfira abaixo para CDB ou Poupança.</p>
+
+          <form id="transfer-form" class="transfer-grid no-print">
+            <div>
+              <label for="tr-from">Origem</label>
+              <select id="tr-from">
+                <option value="caixa">Caixa</option>
+                <option value="cdb">CDB (0,8% a.m.)</option>
+                <option value="poupanca">Poupança (0,5% a.m.)</option>
+              </select>
+            </div>
+            <div>
+              <label for="tr-to">Destino</label>
+              <select id="tr-to">
+                <option value="cdb">CDB (0,8% a.m.)</option>
+                <option value="poupanca">Poupança (0,5% a.m.)</option>
+                <option value="caixa">Caixa</option>
+              </select>
+            </div>
+            <div>
+              <label for="tr-amount">Valor (R$)</label>
+              <input id="tr-amount" type="number" step="0.01" min="0.01" placeholder="0,00" />
+            </div>
+            <div class="transfer-btns">
+              <button type="submit" class="btn btn-cyan">Transferir</button>
+              <button type="button" id="btn-transfer-all-caixa" class="btn btn-gold">Transferir Todo o Caixa</button>
+            </div>
+          </form>
+          <div id="transfer-msg" class="feedback-inline hidden"></div>
+        </div>
+
+        <div class="panel-box cyan-border">
+          <h3 class="cyan-text">ATIVOS / ECONOMIAS • RENDA FIXA</h3>
+          <div class="ledger-table">
+            <div class="ledger-row">
+              <span>CDB (0,8% ao mês)</span>
+              <span id="val-cdb-principal">R$ 0,00</span>
+              <strong class="cyan-text" id="val-cdb-interest">+ R$ 0,00/mês</strong>
+            </div>
+            <div class="ledger-row">
+              <span>POUPANÇA (0,5% ao mês)</span>
+              <span id="val-poup-principal">R$ 0,00</span>
+              <strong class="cyan-text" id="val-poup-interest">+ R$ 0,00/mês</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabela de Ações e FIIs (Mínimo 15 linhas, rolagem horizontal própria) -->
+      <div class="panel-box cyan-border">
+        <div class="row-between">
+          <h3 class="cyan-text">AÇÕES / FIIs NA CARTEIRA</h3>
+          <span class="small-muted">Provento de ações: estimativa mensal equivalente</span>
+        </div>
+        <div class="table-scroll-x">
+          <table class="assets-table">
+            <thead>
+              <tr>
+                <th>AÇÕES / FIIs</th>
+                <th class="num">CUSTO TOTAL</th>
+                <th class="num">QUANTIDADE</th>
+                <th class="num">PROVENTO / MÊS</th>
+                <th class="num">DIVIDENDO TOTAL</th>
+                <th class="num">PREÇO MÉDIO</th>
+                <th class="num">COTAÇÃO ATUAL</th>
+              </tr>
+            </thead>
+            <tbody id="holdings-tbody"></tbody>
+            <tfoot>
+              <tr class="total-row">
+                <td>TOTAL INVESTIDO</td>
+                <td class="num" id="val-total-invested">R$ 0,00</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="num" id="val-total-dividends-foot">R$ 0,00</td>
+                <td class="num">—</td>
+                <td class="num" id="val-portfolio-market">R$ 0,00</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA 2: COMPRAR OFERTA E VENDER ATIVOS -->
+    <div id="tab-operar" class="tab-panel hidden">
+      <!-- Seção de Compra (Oferta Aberta da Rodada) -->
+      <div id="section-buy" class="panel-box gold-border">
+        <h2 class="gold-text">Decisão de Compra — Oferta da Rodada</h2>
+        <div id="buy-closed-msg" class="muted">Nenhuma oferta de compra aberta no momento. Aguarde o apresentador liberar uma carta de mercado.</div>
+
+        <form id="buy-form" class="stack-form hidden">
+          <label for="buy-ticker">Ativo da Oferta</label>
+          <select id="buy-ticker"></select>
+
+          <label for="buy-qty">Quantidade de Unidades</label>
+          <input id="buy-qty" type="number" min="1" step="1" value="1000" />
+          <div class="small-muted" id="buy-lot-hint">Ações em lotes de 1.000 e FIIs em unidades inteiras, por regra do jogo.</div>
+
+          <div class="preview-box" id="buy-preview-box">
+            <div>Cotação fixa da oferta: <strong id="prev-buy-price">R$ 0,00</strong></div>
+            <div>Custo da compra: <strong id="prev-buy-cost">R$ 0,00</strong></div>
+            <div>Provento mensal equivalente adicionado: <strong class="cyan-text" id="prev-buy-div">R$ 0,00</strong></div>
+            <div>Saldo na origem: <strong id="prev-buy-avail">R$ 0,00</strong> • Máximo que cabe no saldo: <strong id="prev-buy-max">0</strong></div>
+          </div>
+
+          <label for="buy-source">Origem do Dinheiro</label>
+          <select id="buy-source">
+            <option value="cdb">CDB</option>
+            <option value="poupanca">Poupança</option>
+            <option value="caixa">Caixa</option>
+          </select>
+
+          <div id="buy-block-reason" class="error-banner hidden"></div>
+          <div id="buy-success-msg" class="success-banner hidden"></div>
+
+          <div class="btn-row">
+            <button type="submit" id="btn-confirm-buy" class="btn btn-primary">Confirmar Compra</button>
+            <button type="button" id="btn-pass-offer" class="btn btn-outline">Passar Oportunidade</button>
+            <button type="button" id="btn-finish-buys" class="btn btn-gold hidden">Concluir Minhas Compras</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Seção de Venda de Ativos (Disponível a qualquer momento) -->
+      <div id="section-sell" class="panel-box copper-border">
+        <h2 class="copper-text">Vender Ações / FIIs pela Cotação Vigente</h2>
+        <p class="small-muted">Regra educativa do jogo: imposto de 15% sobre o lucro após compensação de prejuízos acumulados (ações e FIIs). Não reproduz integralmente a tributação real.</p>
+        <div class="small-muted">Prejuízo acumulado compensável atual: <strong id="val-carry-loss">R$ 0,00</strong></div>
+
+        <div id="sell-empty-msg" class="muted">Você ainda não possui ações ou FIIs para vender.</div>
+
+        <form id="sell-form" class="stack-form hidden">
+          <label for="sell-ticker">Ativo na Carteira</label>
+          <select id="sell-ticker"></select>
+
+          <label for="sell-qty">Quantidade para Venda</label>
+          <input id="sell-qty" type="number" min="1" step="1" value="1000" />
+
+          <div class="preview-box" id="sell-preview-box">
+            <div>Quantidade possuída: <strong id="prev-sell-owned">0</strong> • Preço médio: <strong id="prev-sell-avg">R$ 0,00</strong></div>
+            <div>Cotação vigente: <strong id="prev-sell-price">R$ 0,00</strong> (<span id="prev-sell-diff">0,00%</span> vs. PM)</div>
+            <div>Resultado bruto da venda: <strong id="prev-sell-gross">R$ 0,00</strong></div>
+            <div>Lucro / Prejuízo da operação: <strong id="prev-sell-pnl">R$ 0,00</strong></div>
+            <div>Prejuízo compensado: <strong id="prev-sell-comp">R$ 0,00</strong></div>
+            <div>Imposto educativo (15%): <strong class="copper-text" id="prev-sell-tax">R$ 0,00</strong></div>
+            <div>Valor líquido creditado no caixa: <strong class="cyan-text" id="prev-sell-net">R$ 0,00</strong></div>
+          </div>
+
+          <div id="sell-block-reason" class="error-banner hidden"></div>
+          <div id="sell-success-msg" class="success-banner hidden"></div>
+
+          <button type="submit" id="btn-confirm-sell" class="btn btn-copper">Confirmar Venda</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ABA 3: BENS MATERIAIS E PENDÊNCIAS OBRIGATÓRIAS -->
+    <div id="tab-bens" class="tab-panel hidden">
+      <div id="section-goods" class="panel-box gold-border">
+        <h2 class="gold-text">Bens Materiais e Cobranças Obrigatórias</h2>
+        <p class="small-muted">Bens materiais são debitados automaticamente do CDB. Se o saldo for insuficiente, a pendência bloqueia o avanço da rodada até você recompor o CDB (vendendo ativos ou transferindo caixa).</p>
+
+        <div id="pending-goods-list" class="goods-list"></div>
+        <hr class="divider" />
+        <h3>Bens Adquiridos</h3>
+        <div id="owned-goods-list" class="goods-list"></div>
+      </div>
+    </div>
+
+    <!-- ABA 4: EVOLUÇÃO TEMPORAL -->
+    <div id="tab-evolucao" class="tab-panel hidden">
+      <div class="panel-box cyan-border">
+        <h2 class="cyan-text">Evolução Temporal do Demonstrativo</h2>
+        <p class="small-muted">Histórico completo de compras, vendas, recebimentos, transferências, despesas, dependentes, revisões de proventos, bens e impostos.</p>
+        <div id="history-list" class="history-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal: QR Code Grande -->
+  <div id="modal-qr" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card qr-modal-card">
+      <div class="row-between">
+        <h3>Entrada dos Participantes</h3>
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-qr">Fechar</button>
+      </div>
+      <p class="muted">Escaneie com a câmera do celular e informe seu nome para receber sua vaga e profissão.</p>
+      <div class="qr-image-wrap">
+        <img id="qr-img" alt="QR Code de entrada no evento" />
+      </div>
+      <div class="qr-code-text">
+        Código da sala: <strong id="qr-invite-code">—</strong>
+      </div>
+      <div class="qr-url-box" id="qr-join-url">—</div>
+    </div>
+  </div>
+
+  <!-- Modal: Carta Liberada no Celular / Apresentador -->
+  <div id="modal-card" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card card-popup">
+      <div class="row-between">
+        <span class="gold-tag" id="modal-card-cat">CARTA</span>
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-card">Fechar</button>
+      </div>
+      <div class="card-popup-body">
+        <img id="modal-card-img" class="card-art-img" alt="Arte da carta" />
+        <div class="card-popup-details">
+          <h3 id="modal-card-title">Título da Carta</h3>
+          <div class="card-destaque" id="modal-card-destaque"></div>
+          <p id="modal-card-narrative"></p>
+          <p class="small-muted" id="modal-card-obs"></p>
+          <div id="modal-card-effects" class="effects-list"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="modal-card-action-btn" class="btn btn-primary btn-block">Ir para Decisão no Demonstrativo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Vitória Individual -->
+  <div id="modal-victory" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card victory-card">
+      <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+      <span class="gold-tag">LIBERDADE FINANCEIRA ALCANÇADA</span>
+      <h2>Você ganhou o jogo!</h2>
+      <p id="victory-player-name" class="victory-name"></p>
+      <p class="muted">Sua renda passiva mensal superou suas despesas totais e não há dívidas obrigatórias pendentes.</p>
+      <div class="victory-stats">
+        <div>
+          <span>Renda Passiva (D)</span>
+          <strong class="cyan-text" id="victory-passive">R$ 0,00</strong>
+        </div>
+        <div>
+          <span>Despesas Totais (F)</span>
+          <strong class="copper-text" id="victory-expenses">R$ 0,00</strong>
+        </div>
+      </div>
+      <button type="button" class="btn btn-gold btn-lg" data-close-modal="modal-victory">Continuar Acompanhando</button>
+    </div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

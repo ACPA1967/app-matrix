@@ -1,0 +1,3035 @@
+[
+  {
+    "id": "APD-01",
+    "category": "acoes",
+    "empresa": "Banco Central Sul",
+    "ticker": "BNCO4",
+    "preco": "R$ 15,00",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "0,67% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-02",
+    "category": "acoes",
+    "empresa": "Banco Federal",
+    "ticker": "BFED3",
+    "preco": "R$ 20,00",
+    "dividendoAnual": "R$ 2,40",
+    "dividendoMensal": "R$ 0,20",
+    "dyMensal": "1,00% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-03",
+    "category": "acoes",
+    "empresa": "CombustBras",
+    "ticker": "COMB3",
+    "preco": "R$ 25,00",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "0,40% a.m.",
+    "sector": "commodities",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-04",
+    "category": "acoes",
+    "empresa": "Banco Central Sul",
+    "ticker": "BNCO4",
+    "preco": "R$ 10,00",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "1,00% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-05",
+    "category": "acoes",
+    "empresa": "UniBank",
+    "ticker": "UNIB4",
+    "preco": "R$ 30,00",
+    "dividendoAnual": "R$ 3,00",
+    "dividendoMensal": "R$ 0,25",
+    "dyMensal": "0,83% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-06",
+    "category": "acoes",
+    "empresa": "TorresPower",
+    "ticker": "TPRS4",
+    "preco": "R$ 30,00",
+    "dividendoAnual": "R$ 3,60",
+    "dividendoMensal": "R$ 0,30",
+    "dyMensal": "1,00% a.m.",
+    "sector": "eletricas",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-07",
+    "category": "acoes",
+    "empresa": "Banco Ibérico",
+    "ticker": "IBER11",
+    "preco": "R$ 30,00",
+    "dividendoAnual": "R$ 2,40",
+    "dividendoMensal": "R$ 0,20",
+    "dyMensal": "0,67% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-09",
+    "category": "acoes",
+    "empresa": "SeguraVida",
+    "ticker": "SGRD3",
+    "preco": "R$ 30,00",
+    "dividendoAnual": "R$ 3,00",
+    "dividendoMensal": "R$ 0,25",
+    "dyMensal": "0,83% a.m.",
+    "sector": "seguros",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-10",
+    "category": "acoes",
+    "empresa": "CombustBras",
+    "ticker": "COMB3",
+    "preco": "R$ 10,00",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "1,00% a.m.",
+    "sector": "commodities",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-11",
+    "category": "acoes",
+    "empresa": "Banco Central Sul",
+    "ticker": "BNCO4",
+    "preco": "R$ 10,55",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "0,95% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-12",
+    "category": "acoes",
+    "empresa": "Banco Federal",
+    "ticker": "BFED3",
+    "preco": "R$ 22,20",
+    "dividendoAnual": "R$ 2,40",
+    "dividendoMensal": "R$ 0,20",
+    "dyMensal": "0,90% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-13",
+    "category": "acoes",
+    "empresa": "PetroNação",
+    "ticker": "PETN4",
+    "preco": "R$ 68,40",
+    "dividendoAnual": "R$ 7,80",
+    "dividendoMensal": "R$ 0,65",
+    "dyMensal": "0,95% a.m.",
+    "sector": "commodities",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-14",
+    "category": "acoes",
+    "empresa": "AltaLinhas",
+    "ticker": "ALTA11",
+    "preco": "R$ 44,45",
+    "dividendoAnual": "R$ 4,80",
+    "dividendoMensal": "R$ 0,40",
+    "dyMensal": "0,90% a.m.",
+    "sector": "eletricas",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-15",
+    "category": "acoes",
+    "empresa": "CombustBras",
+    "ticker": "COMB3",
+    "preco": "R$ 10,55",
+    "dividendoAnual": "R$ 1,20",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "0,95% a.m.",
+    "sector": "commodities",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-16",
+    "category": "acoes",
+    "empresa": "UniBank",
+    "ticker": "UNIB4",
+    "preco": "R$ 27,80",
+    "dividendoAnual": "R$ 3,00",
+    "dividendoMensal": "R$ 0,25",
+    "dyMensal": "0,90% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-17",
+    "category": "acoes",
+    "empresa": "EnergMega",
+    "ticker": "EMEG4",
+    "preco": "R$ 15,80",
+    "dividendoAnual": "R$ 1,80",
+    "dividendoMensal": "R$ 0,15",
+    "dyMensal": "0,95% a.m.",
+    "sector": "eletricas",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-18",
+    "category": "acoes",
+    "empresa": "TorresPower",
+    "ticker": "TPRS4",
+    "preco": "R$ 32,25",
+    "dividendoAnual": "R$ 3,60",
+    "dividendoMensal": "R$ 0,30",
+    "dyMensal": "0,93% a.m.",
+    "sector": "eletricas",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-19",
+    "category": "acoes",
+    "empresa": "Banco Ibérico",
+    "ticker": "IBER11",
+    "preco": "R$ 20,40",
+    "dividendoAnual": "R$ 2,40",
+    "dividendoMensal": "R$ 0,20",
+    "dyMensal": "0,98% a.m.",
+    "sector": "bancos",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "APD-20",
+    "category": "acoes",
+    "empresa": "SeguraVida",
+    "ticker": "SGRD3",
+    "preco": "R$ 27,15",
+    "dividendoAnual": "R$ 3,00",
+    "dividendoMensal": "R$ 0,25",
+    "dyMensal": "0,92% a.m.",
+    "sector": "seguros",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-01",
+    "category": "fiis",
+    "ticker": "CRIP11",
+    "fundo": "CRIPapel FII",
+    "segmento": "PAPEL",
+    "cotacao": "R$ 23,49",
+    "dividendoMensal": "R$ 0,28188",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "0,24",
+    "liquidezDiaria": "R$ 574.734",
+    "qtdImoveis": "—",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "15,33% a.a.",
+    "revised": true,
+    "sector": "papel",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-02",
+    "category": "fiis",
+    "ticker": "RCBI11",
+    "fundo": "RecebImob FII",
+    "segmento": "PAPEL",
+    "cotacao": "R$ 58,50",
+    "dividendoMensal": "R$ 0,70",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "0,74",
+    "liquidezDiaria": "Sem liquidez",
+    "qtdImoveis": "—",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "14,36% a.a.",
+    "revised": true,
+    "sector": "papel",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-03",
+    "category": "fiis",
+    "ticker": "LAJC11",
+    "fundo": "LajesCorp FII",
+    "segmento": "LAJES CORPORATIVAS",
+    "cotacao": "R$ 9,25",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "1,08% a.m.",
+    "pvp": "0,18",
+    "liquidezDiaria": "R$ 168.056",
+    "qtdImoveis": "—",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "12,97% a.a.",
+    "revised": true,
+    "sector": "lajes",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-04",
+    "category": "fiis",
+    "ticker": "CRIR11",
+    "fundo": "CRIRenda FII",
+    "segmento": "PAPEL",
+    "cotacao": "R$ 83,04",
+    "dividendoMensal": "R$ 0,99648",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "0,93",
+    "liquidezDiaria": "R$ 3.259.240",
+    "qtdImoveis": "1",
+    "vacancia": "100,00%",
+    "dyAnualizadoSimples": "14,88% a.a.",
+    "revised": true,
+    "sector": "papel",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-05",
+    "category": "fiis",
+    "ticker": "AGRI11",
+    "fundo": "AgroCred FII",
+    "segmento": "AGRO",
+    "cotacao": "R$ 95,30",
+    "dividendoMensal": "R$ 1,1436",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "0,76",
+    "liquidezDiaria": "R$ 659.438",
+    "qtdImoveis": "10",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "14,48% a.a.",
+    "revised": true,
+    "sector": "agro",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-06",
+    "category": "fiis",
+    "ticker": "TERR11",
+    "fundo": "TerraCred FII",
+    "segmento": "AGRO",
+    "cotacao": "R$ 94,98",
+    "dividendoMensal": "R$ 1,00",
+    "dyMensal": "1,05% a.m.",
+    "pvp": "1,04",
+    "liquidezDiaria": "R$ 3.188.900",
+    "qtdImoveis": "29",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "12,63% a.a.",
+    "revised": true,
+    "sector": "agro",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-07",
+    "category": "fiis",
+    "ticker": "LOGP11",
+    "fundo": "LogPrime FII",
+    "segmento": "LOGÍSTICA",
+    "cotacao": "R$ 104,00",
+    "dividendoMensal": "R$ 0,80",
+    "dyMensal": "0,77% a.m.",
+    "pvp": "1,01",
+    "liquidezDiaria": "R$ 12.026.000",
+    "qtdImoveis": "30",
+    "vacancia": "3,02%",
+    "dyAnualizadoSimples": "9,23% a.a.",
+    "revised": true,
+    "sector": "logistica",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-08",
+    "category": "fiis",
+    "ticker": "GRDM11",
+    "fundo": "Guardian Mix FII",
+    "segmento": "HÍBRIDO",
+    "cotacao": "R$ 8,44",
+    "dividendoMensal": "R$ 0,08",
+    "dyMensal": "0,95% a.m.",
+    "pvp": "0,89",
+    "liquidezDiaria": "R$ 18.802.600",
+    "qtdImoveis": "30",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "11,37% a.a.",
+    "revised": true,
+    "sector": "hibrido",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-09",
+    "category": "fiis",
+    "ticker": "GALP11",
+    "fundo": "Galpão Renda FII",
+    "segmento": "LOGÍSTICA",
+    "cotacao": "R$ 10,26",
+    "dividendoMensal": "R$ 0,10",
+    "dyMensal": "0,97% a.m.",
+    "pvp": "0,92",
+    "liquidezDiaria": "R$ 10.392.100",
+    "qtdImoveis": "41",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "11,70% a.a.",
+    "revised": true,
+    "sector": "logistica",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-10",
+    "category": "fiis",
+    "ticker": "HOSP11",
+    "fundo": "HospRenda FII",
+    "segmento": "HOSPITAL",
+    "cotacao": "R$ 283,00",
+    "dividendoMensal": "R$ 2,51",
+    "dyMensal": "0,89% a.m.",
+    "pvp": "0,99",
+    "liquidezDiaria": "R$ 34.952",
+    "qtdImoveis": "1",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "10,64% a.a.",
+    "revised": true,
+    "sector": "hospital",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-11",
+    "category": "fiis",
+    "ticker": "URBR11",
+    "fundo": "UrbanRenda FII",
+    "segmento": "OUTROS",
+    "cotacao": "R$ 132,90",
+    "dividendoMensal": "R$ 0,95",
+    "dyMensal": "0,71% a.m.",
+    "pvp": "1,03",
+    "liquidezDiaria": "R$ 4.416.390",
+    "qtdImoveis": "100",
+    "vacancia": "0,81%",
+    "dyAnualizadoSimples": "8,58% a.a.",
+    "revised": true,
+    "sector": "outros",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-12",
+    "category": "fiis",
+    "ticker": "SHOP11",
+    "fundo": "ShopCenter FII",
+    "segmento": "SHOPPINGS",
+    "cotacao": "R$ 95,90",
+    "dividendoMensal": "R$ 0,55",
+    "dyMensal": "0,57% a.m.",
+    "pvp": "0,92",
+    "liquidezDiaria": "R$ 4.793.120",
+    "qtdImoveis": "14",
+    "vacancia": "86,59%",
+    "dyAnualizadoSimples": "6,88% a.a.",
+    "revised": true,
+    "sector": "shoppings",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-13",
+    "category": "fiis",
+    "ticker": "VARE11",
+    "fundo": "VarejoFund FII",
+    "segmento": "HÍBRIDO",
+    "cotacao": "R$ 91,80",
+    "dividendoMensal": "R$ 0,93",
+    "dyMensal": "1,01% a.m.",
+    "pvp": "0,92",
+    "liquidezDiaria": "R$ 26.190.800",
+    "qtdImoveis": "122",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "12,16% a.a.",
+    "revised": true,
+    "sector": "hibrido",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-14",
+    "category": "fiis",
+    "ticker": "FGRO11",
+    "fundo": "FundAgro FII",
+    "segmento": "AGRO",
+    "cotacao": "R$ 9,83",
+    "dividendoMensal": "R$ 0,11796",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "1,02",
+    "liquidezDiaria": "R$ 2.798.350",
+    "qtdImoveis": "—",
+    "vacancia": "0,00%",
+    "dyAnualizadoSimples": "17,09% a.a.",
+    "revised": true,
+    "sector": "agro",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-15",
+    "category": "fiis",
+    "ticker": "MALP11",
+    "fundo": "MallPrime FII",
+    "segmento": "SHOPPINGS",
+    "cotacao": "R$ 110,80",
+    "dividendoMensal": "R$ 0,92",
+    "dyMensal": "0,83% a.m.",
+    "pvp": "1,00",
+    "liquidezDiaria": "R$ 17.887.100",
+    "qtdImoveis": "16",
+    "vacancia": "4,00%",
+    "dyAnualizadoSimples": "9,96% a.a.",
+    "revised": true,
+    "sector": "shoppings",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-16",
+    "category": "fiis",
+    "ticker": "RMIX11",
+    "fundo": "RendaMix FII",
+    "segmento": "HÍBRIDO",
+    "cotacao": "R$ 9,56",
+    "dividendoMensal": "R$ 0,11472",
+    "dyMensal": "1,20% a.m.",
+    "pvp": "0,72",
+    "liquidezDiaria": "R$ 187.889",
+    "qtdImoveis": "9",
+    "vacancia": "0,83%",
+    "dyAnualizadoSimples": "15,06% a.a.",
+    "revised": true,
+    "sector": "hibrido",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "FII-17",
+    "category": "fiis",
+    "ticker": "LOGM11",
+    "fundo": "LogMaster FII",
+    "segmento": "LOGÍSTICA",
+    "cotacao": "R$ 157,90",
+    "dividendoMensal": "R$ 1,10",
+    "dyMensal": "0,70% a.m.",
+    "pvp": "0,95",
+    "liquidezDiaria": "R$ 14.589.600",
+    "qtdImoveis": "28",
+    "vacancia": "2,91%",
+    "dyAnualizadoSimples": "8,36% a.a.",
+    "revised": true,
+    "sector": "logistica",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo."
+  },
+  {
+    "id": "MIS-01",
+    "category": "miscelania",
+    "titulo": "CAFÉ E LANCHES DIÁRIOS",
+    "narrativa": "Os pequenos agrados diários em cafés gourmet e lanches rápidos que você se faz têm sido um prazer. Porém, isso gera um custo mensal adicional.",
+    "gastoMensal": "R$ 100,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 100,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-02",
+    "category": "miscelania",
+    "titulo": "GASTOS COM IFOOD",
+    "narrativa": "A facilidade de não ter de sair de casa para comer ou não ter de cozinhar fez você desenvolver o hábito de pedir comida pelo iFood. Agora você tem um fluxo de caixa negativo por mês.",
+    "gastoMensal": "R$ 200,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 200,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-03",
+    "category": "miscelania",
+    "titulo": "ASSINATURA DE STREAMING",
+    "narrativa": "A comodidade de acessar vários conteúdos por meio de diversas plataformas de streaming. Isso fez você assinar múltiplos serviços, que agora contribuem para um fluxo de caixa negativo.",
+    "gastoMensal": "R$ 100,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 100,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-04",
+    "category": "miscelania",
+    "titulo": "REFEIÇÕES FORA DE CASA",
+    "narrativa": "A conveniência de não preparar refeições diárias te levou a comer habitualmente fora. Embora a experiência seja agradável, os custos resultaram em um déficit mensal.",
+    "gastoMensal": "R$ 300,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 300,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-05",
+    "category": "miscelania",
+    "titulo": "COMPRAS POR IMPULSO",
+    "narrativa": "A empolgação de fazer compras muitas vezes resultou em aquisições desnecessárias e impulsivas. Essas compras têm gerado um gasto adicional mensal.",
+    "gastoMensal": "R$ 300,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 300,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-06",
+    "category": "miscelania",
+    "titulo": "REVISTAS E JORNAIS",
+    "narrativa": "A assinatura de revistas e jornais online tornou-se uma prática habitual. Você assinou alguns desses periódicos gerando um gasto adicional mensal.",
+    "gastoMensal": "R$ 300,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 300,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-07",
+    "category": "miscelania",
+    "titulo": "INSCRIÇÃO EM ACADEMIA",
+    "narrativa": "A necessidade de melhorar a saúde lhe fez buscar um programa de exercícios em uma academia. Isso gerou um gasto adicional.",
+    "gastoMensal": "R$ 300,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 300,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-08",
+    "category": "miscelania",
+    "titulo": "ITENS DA MODA",
+    "narrativa": "A busca por moda e acessórios tornou-se um hábito. Você tem agora um gasto mensal recorrente com esses itens.",
+    "gastoMensal": "R$ 300,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 300,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-09",
+    "category": "miscelania",
+    "titulo": "CAFÉ E LANCHES DIÁRIOS II",
+    "narrativa": "Os pequenos agrados diários em cafés gourmet e lanches rápidos que você se faz têm sido um prazer. Porém, isso gera um custo mensal adicional.",
+    "gastoMensal": "R$ 150,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 150,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-10",
+    "category": "miscelania",
+    "titulo": "GASTOS COM IFOOD II",
+    "narrativa": "A facilidade de não ter de sair de casa para comer ou não ter de cozinhar fez você desenvolver o hábito de pedir comida pelo iFood. Agora você tem um fluxo de caixa negativo por mês.",
+    "gastoMensal": "R$ 250,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 250,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-11",
+    "category": "miscelania",
+    "titulo": "STREAMING II",
+    "narrativa": "A comodidade de acessar vários conteúdos por meio de diversas plataformas de streaming. Isso fez você assinar múltiplos serviços.",
+    "gastoMensal": "R$ 150,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 150,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-12",
+    "category": "miscelania",
+    "titulo": "REFEIÇÕES FORA II",
+    "narrativa": "A conveniência de não preparar refeições diárias te levou a comer habitualmente fora. Embora a experiência seja agradável, os custos resultaram em um déficit mensal.",
+    "gastoMensal": "R$ 500,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 500,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-13",
+    "category": "miscelania",
+    "titulo": "COMPRAS POR IMPULSO II",
+    "narrativa": "A empolgação de fazer compras muitas vezes resultou em aquisições desnecessárias e impulsivas. Essas compras têm gerado um gasto adicional mensal.",
+    "gastoMensal": "R$ 400,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 400,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-14",
+    "category": "miscelania",
+    "titulo": "REVISTAS E JORNAIS II",
+    "narrativa": "A assinatura de revistas e jornais online tornou-se uma prática habitual. Você assinou alguns desses periódicos gerando um gasto adicional mensal.",
+    "gastoMensal": "R$ 350,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 350,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-15",
+    "category": "miscelania",
+    "titulo": "ACADEMIA II",
+    "narrativa": "A necessidade de melhorar a saúde lhe fez buscar um programa de exercícios em uma academia. Isso gerou um gasto adicional.",
+    "gastoMensal": "R$ 180,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 180,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "MIS-16",
+    "category": "miscelania",
+    "titulo": "ITENS DA MODA II",
+    "narrativa": "A busca por moda e acessórios tornou-se um hábito. Você tem agora um gasto mensal recorrente com esses itens.",
+    "gastoMensal": "R$ 360,00",
+    "observacao": "Inclua no demonstrativo financeiro e atualize seu fluxo de caixa.",
+    "efeito": "Acrescentar R$ 360,00 às despesas mensais da mesa da vez."
+  },
+  {
+    "id": "BEM-01",
+    "category": "bens",
+    "nome": "XBOX DE ÚLTIMA GERAÇÃO",
+    "custoTotal": "R$ 4.500,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 500,00"
+  },
+  {
+    "id": "BEM-02",
+    "category": "bens",
+    "nome": "PAR DE TÊNIS",
+    "custoTotal": "R$ 1.000,00",
+    "vendavel": false,
+    "valorRevenda": null
+  },
+  {
+    "id": "BEM-03",
+    "category": "bens",
+    "nome": "SMARTWATCH S5",
+    "custoTotal": "R$ 2.100,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 800,00"
+  },
+  {
+    "id": "BEM-04",
+    "category": "bens",
+    "nome": "SMARTWATCH APPLE A",
+    "custoTotal": "R$ 9.100,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 2.000,00"
+  },
+  {
+    "id": "BEM-05",
+    "category": "bens",
+    "nome": "ROUPA SOB MEDIDA",
+    "custoTotal": "R$ 1.000,00",
+    "vendavel": false,
+    "valorRevenda": null
+  },
+  {
+    "id": "BEM-06",
+    "category": "bens",
+    "nome": "BICICLETA SPINNING",
+    "custoTotal": "R$ 6.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.500,00"
+  },
+  {
+    "id": "BEM-07",
+    "category": "bens",
+    "nome": "ESTEIRA ELÉTRICA",
+    "custoTotal": "R$ 5.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.000,00"
+  },
+  {
+    "id": "BEM-08",
+    "category": "bens",
+    "nome": "ESTAÇÃO DE MUSCULAÇÃO",
+    "custoTotal": "R$ 4.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.500,00"
+  },
+  {
+    "id": "BEM-09",
+    "category": "bens",
+    "nome": "SMART TV 75 POLEGADAS",
+    "custoTotal": "R$ 9.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 2.500,00"
+  },
+  {
+    "id": "BEM-10",
+    "category": "bens",
+    "nome": "APARELHO CELULAR A",
+    "custoTotal": "R$ 5.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 2.000,00"
+  },
+  {
+    "id": "BEM-11",
+    "category": "bens",
+    "nome": "APARELHO CELULAR B",
+    "custoTotal": "R$ 4.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.500,00"
+  },
+  {
+    "id": "BEM-12",
+    "category": "bens",
+    "nome": "VIOLÃO ELETROACÚSTICO",
+    "custoTotal": "R$ 15.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 5.000,00"
+  },
+  {
+    "id": "BEM-13",
+    "category": "bens",
+    "nome": "APARELHO CELULAR C",
+    "custoTotal": "R$ 3.500,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.000,00"
+  },
+  {
+    "id": "BEM-14",
+    "category": "bens",
+    "nome": "SMARTWATCH APPLE B",
+    "custoTotal": "R$ 6.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 3.000,00"
+  },
+  {
+    "id": "BEM-15",
+    "category": "bens",
+    "nome": "LAVADORA E SECADORA",
+    "custoTotal": "R$ 4.000,00",
+    "vendavel": false,
+    "valorRevenda": null
+  },
+  {
+    "id": "BEM-16",
+    "category": "bens",
+    "nome": "SMART TV 85 POLEGADAS",
+    "custoTotal": "R$ 11.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 3.000,00"
+  },
+  {
+    "id": "BEM-17",
+    "category": "bens",
+    "nome": "SMARTWATCH APPLE C",
+    "custoTotal": "R$ 10.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 5.000,00"
+  },
+  {
+    "id": "BEM-18",
+    "category": "bens",
+    "nome": "REFRIGERADOR FROST FREE",
+    "custoTotal": "R$ 5.000,00",
+    "vendavel": true,
+    "valorRevenda": "R$ 1.000,00"
+  },
+  {
+    "id": "FAT-01",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "AltaLinhas EM QUEDA",
+    "narrativa": "O medo dos investidores a respeito do futuro dos lucros da AltaLinhas tem gerado diminuições nas cotações. Qualquer jogador pode comprar:",
+    "destaque": "ALTA11 A R$ 25,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 25,00",
+    "dividendoMensal": "R$ 0,175",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "25.00",
+      "dividendoMensalPorUnidade": "0.17500",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "ALTA11",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-02",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "ALTA DA SELIC",
+    "narrativa": "O forte aumento da taxa Selic gerou uma queda expressiva nos preços das ações. Qualquer jogador pode comprar:",
+    "destaque": "TPRS4 A R$ 15,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 15,00",
+    "dividendoMensal": "R$ 0,18",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "15.00",
+      "dividendoMensalPorUnidade": "0.18000",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "TPRS4",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-03",
+    "category": "fatos",
+    "tag": "RECEITA EXTRA",
+    "titulo": "PROCESSO TRABALHISTA",
+    "narrativa": "Você ganhou uma ação trabalhista e receberá R$ 300.000,00.",
+    "destaque": "+ R$ 300.000,00",
+    "observacao": "Receba esse valor do banco. Atualize seu demonstrativo financeiro.",
+    "alcance": "Todos os jogadores presentes"
+  },
+  {
+    "id": "FAT-04",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "JUROS ALTOS NOS EUA",
+    "narrativa": "Com juros mais altos nos EUA e mercado fiscal brasileiro se deteriorando, surgiram boas oportunidades. Qualquer jogador pode comprar:",
+    "destaque": "SGRD3 A R$ 20,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 20,00",
+    "dividendoMensal": "R$ 0,14",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "20.00",
+      "dividendoMensalPorUnidade": "0.14000",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "SGRD3",
+    "sector": "seguros"
+  },
+  {
+    "id": "FAT-05",
+    "category": "fatos",
+    "tag": "REVISÃO DE DIVIDENDO",
+    "titulo": "TorresPower — novas linhas",
+    "narrativa": "A empresa de transmissão de energia TorresPower colocou três novas linhas em operação. Isso aumentou os lucros e o pagamento de dividendos dos próximos anos.",
+    "destaque": "TPRS4: R$ 0,40 mensal",
+    "observacao": "A nova estimativa pode aumentar ou diminuir em relação à carta anterior. Vale para toda a posição de todos os jogadores. Confira o efeito aplicado no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "ticker": "TPRS4",
+    "sector": "eletricas",
+    "regraDividendo": "Revisão da estimativa recorrente; não é um pagamento extraordinário."
+  },
+  {
+    "id": "FAT-06",
+    "category": "fatos",
+    "tag": "REVISÃO DE DIVIDENDO",
+    "titulo": "AltaLinhas - NOVAS LINHAS",
+    "narrativa": "A empresa de transmissão de energia AltaLinhas colocou duas novas linhas em operação. Isso aumentou os lucros e o pagamento de dividendos dos próximos anos.",
+    "destaque": "ALTA11: R$ 0,45 mensal",
+    "observacao": "A nova estimativa pode aumentar ou diminuir em relação à carta anterior. Vale para toda a posição de todos os jogadores. Confira o efeito aplicado no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "ticker": "ALTA11",
+    "sector": "eletricas",
+    "regraDividendo": "Revisão da estimativa recorrente; não é um pagamento extraordinário."
+  },
+  {
+    "id": "FAT-07",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "CHINA AGITA MERCADOS",
+    "narrativa": "Incertezas na economia da China agitam os mercados mundiais e afetam a Bolsa de Valores no Brasil. Qualquer jogador pode comprar:",
+    "destaque": "IBER11 A R$ 15,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 15,00",
+    "dividendoMensal": "R$ 0,105",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "15.00",
+      "dividendoMensalPorUnidade": "0.10500",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "IBER11",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-08",
+    "category": "fatos",
+    "tag": "REVISÃO DE DIVIDENDO",
+    "titulo": "CombustBras - PETRÓLEO EM ALTA",
+    "narrativa": "A CombustBras atua no setor de energia. Os aumentos frequentes na cotação do petróleo impulsionaram os lucros da empresa, elevando os dividendos.",
+    "destaque": "COMB3: R$ 0,22 mensal",
+    "observacao": "A nova estimativa pode aumentar ou diminuir em relação à carta anterior. Vale para toda a posição de todos os jogadores. Confira o efeito aplicado no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "ticker": "COMB3",
+    "sector": "commodities",
+    "regraDividendo": "Revisão da estimativa recorrente; não é um pagamento extraordinário."
+  },
+  {
+    "id": "FAT-09",
+    "category": "fatos",
+    "tag": "RECEITA EXTRA",
+    "titulo": "HERANÇA",
+    "narrativa": "Você acaba de receber uma herança. Trata-se de uma casa no valor de R$ 500.000,00. Você vendeu a casa rapidamente por R$ 450.000,00.",
+    "destaque": "+ R$ 450.000,00",
+    "observacao": "Receba do banco e atualize seu demonstrativo.",
+    "alcance": "Todos os jogadores presentes"
+  },
+  {
+    "id": "FAT-10",
+    "category": "fatos",
+    "tag": "CRISE / OPORTUNIDADE",
+    "titulo": "PANDEMIA",
+    "narrativa": "Cenário educativo inspirado em uma crise histórica, sem reproduzir os retornos de empresas reais. As cotações vigentes das ações caem 50%. Os proventos recorrentes também são revisados conforme o setor. Cada jogador decide se compra.",
+    "destaque": "DESCONTO DE 50%",
+    "observacao": "Os efeitos exatos por ativo aparecem na carta liberada: cotação, novo provento mensal equivalente e DY. O preço médio do jogador não determina a cotação do mercado.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -50
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "FAT-11",
+    "category": "fatos",
+    "tag": "REVISÃO DE DIVIDENDO",
+    "titulo": "Banco Ibérico LUCRO",
+    "narrativa": "O Banco Ibérico lucrou R$ 14,5 bi - crescimento de 17% em relação ao ano passado. Assim, a empresa revisou a estimativa mensal de proventos.",
+    "destaque": "IBER11: R$ 0,25 mensal",
+    "observacao": "A nova estimativa pode aumentar ou diminuir em relação à carta anterior. Vale para toda a posição de todos os jogadores. Confira o efeito aplicado no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "ticker": "IBER11",
+    "sector": "bancos",
+    "regraDividendo": "Revisão da estimativa recorrente; não é um pagamento extraordinário."
+  },
+  {
+    "id": "FAT-12",
+    "category": "fatos",
+    "tag": "CRISE / OPORTUNIDADE",
+    "titulo": "CRISE SUB-PRIME",
+    "narrativa": "Cenário educativo inspirado em uma crise histórica, sem reproduzir os retornos de empresas reais. As cotações vigentes das ações caem 50%. Os proventos recorrentes também são revisados conforme o setor. Cada jogador decide se compra.",
+    "destaque": "DESCONTO DE 50%",
+    "observacao": "Os efeitos exatos por ativo aparecem na carta liberada: cotação, novo provento mensal equivalente e DY. O preço médio do jogador não determina a cotação do mercado.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -50
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "FAT-13",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "COPOM DERRUBA BOLSA",
+    "narrativa": "O Ibovespa desaba após reunião do COPOM. Essa foi a maior queda em quase dois anos. Qualquer jogador pode comprar:",
+    "destaque": "UNIB4 A R$ 10,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 10,00",
+    "dividendoMensal": "R$ 0,07",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "10.00",
+      "dividendoMensalPorUnidade": "0.07000",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "UNIB4",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-14",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "TAXAÇÃO DE DIVIDENDOS",
+    "narrativa": "O novo governo disse que pretende taxar os dividendos. Isso fez as cotações dos papéis caírem. Qualquer jogador pode comprar:",
+    "destaque": "EMEG4 A R$ 4,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 4,00",
+    "dividendoMensal": "R$ 0,048",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "4.00",
+      "dividendoMensalPorUnidade": "0.04800",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "EMEG4",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-15",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Ibérico LUCRO MENOR",
+    "narrativa": "O Banco Ibérico apresenta um cenário de lucro menor. Na oferta desta carta, a estimativa mensal equivalente é R$ 0,12 por ação, e a cotação é R$ 20,00. Os valores substituem o cenário anterior.",
+    "destaque": "IBER11 A R$ 20,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 20,00",
+    "dividendoMensal": "R$ 0,12",
+    "dyMensal": "0,60% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "20.00",
+      "dividendoMensalPorUnidade": "0.12",
+      "dyMensalPercentual": "0.6"
+    },
+    "ticker": "IBER11",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-16",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Central Sul ABAIXO DO MERCADO",
+    "narrativa": "Após dados fracos de inadimplência no setor, o Banco Central Sul recuou além do razoável. O papel negocia com desconto relevante sobre o valor patrimonial. Qualquer jogador pode comprar:",
+    "destaque": "BNCO4 A R$ 14,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 14,50",
+    "dividendoMensal": "R$ 0,145",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "14.50",
+      "dividendoMensalPorUnidade": "0.14500",
+      "dyMensalPercentual": "1.000"
+    },
+    "ticker": "BNCO4",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-17",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Federal SOB PRESSÃO",
+    "narrativa": "Notícias sobre interferência política no Banco Federal assustaram o mercado. Os fundamentos continuam sólidos e o dividendo segue elevado. Qualquer jogador pode comprar:",
+    "destaque": "BFED3 A R$ 16,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 16,00",
+    "dividendoMensal": "R$ 0,192",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "16.00",
+      "dividendoMensalPorUnidade": "0.19200",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "BFED3",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-18",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "UNIBANK COLATERAL DA CRISE",
+    "narrativa": "O UniBank foi arrastado pela queda geral dos bancos, mesmo com balanço sólido. Gestoras de longo prazo aproveitaram para montar posição. Qualquer jogador pode comprar:",
+    "destaque": "UNIB4 A R$ 34,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 34,50",
+    "dividendoMensal": "R$ 0,345",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "34.50",
+      "dividendoMensalPorUnidade": "0.34500",
+      "dyMensalPercentual": "1.000"
+    },
+    "ticker": "UNIB4",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-19",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "CombustBras — QUEDA DO PETRÓLEO",
+    "narrativa": "A queda abrupta no preço do petróleo levou a CombustBras a níveis de suporte histórico. A empresa segue gerando caixa e distribuindo dividendos. Qualquer jogador pode comprar:",
+    "destaque": "COMB3 A R$ 19,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 19,50",
+    "dividendoMensal": "R$ 0,195",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "19.50",
+      "dividendoMensalPorUnidade": "0.19500",
+      "dyMensalPercentual": "1.000"
+    },
+    "ticker": "COMB3",
+    "sector": "commodities"
+  },
+  {
+    "id": "FAT-20",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "TorresPower — REVISÃO TARIFÁRIA",
+    "narrativa": "Incerteza sobre o próximo ciclo de revisão tarifária da ANEEL fez o papel recuar. O contrato de concessão garante receita previsível por décadas. Qualquer jogador pode comprar:",
+    "destaque": "TPRS4 A R$ 21,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 21,50",
+    "dividendoMensal": "R$ 0,258",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "21.50",
+      "dividendoMensalPorUnidade": "0.25800",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "TPRS4",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-21",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Ibérico ABAIXO DO SETOR",
+    "narrativa": "O Banco Ibérico Brasil ficou para trás na recuperação do setor bancário. O papel negocia com desconto em relação aos pares e com DY atrativo. Qualquer jogador pode comprar:",
+    "destaque": "IBER11 A R$ 25,90",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 25,90",
+    "dividendoMensal": "R$ 0,259",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "25.90",
+      "dividendoMensalPorUnidade": "0.25900",
+      "dyMensalPercentual": "1.000"
+    },
+    "ticker": "IBER11",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-22",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "SeguraVida CORRIGINDO",
+    "narrativa": "Após longa alta, a SeguraVida iniciou um movimento de correção técnica saudável. O crescimento do lucro segue acima dos pares do setor de seguros. Qualquer jogador pode comprar:",
+    "destaque": "SGRD3 A R$ 31,70",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 31,70",
+    "dividendoMensal": "R$ 0,3804",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "31.70",
+      "dividendoMensalPorUnidade": "0.38040",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "SGRD3",
+    "sector": "seguros"
+  },
+  {
+    "id": "FAT-23",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "AltaLinhas — ALTA DA SELIC",
+    "narrativa": "Com a Selic em trajetória de alta, as transmissoras de energia sofreram como ativos de renda. A AltaLinhas segue com contrato garantido e dividendo previsível. Qualquer jogador pode comprar:",
+    "destaque": "ALTA11 A R$ 33,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 33,50",
+    "dividendoMensal": "R$ 0,2345",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "33.50",
+      "dividendoMensalPorUnidade": "0.23450",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "ALTA11",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-24",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "ENERGMEGA — RESULTADO ABAIXO",
+    "narrativa": "Resultado abaixo do esperado no trimestre gerou forte venda de EMEG4. A empresa continua distribuidora relevante de energia com JCP consistente. Qualquer jogador pode comprar:",
+    "destaque": "EMEG4 A R$ 10,20",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 10,20",
+    "dividendoMensal": "R$ 0,1224",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "10.20",
+      "dividendoMensalPorUnidade": "0.12240",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "EMEG4",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-25",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Central Sul — GUIDANCE REVISADO",
+    "narrativa": "O Banco Central Sul revisou o guidance de crédito para baixo, frustrando parte do mercado. Fundos de valor veem precificação excessivamente pessimista. Qualquer jogador pode comprar:",
+    "destaque": "BNCO4 A R$ 16,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 16,00",
+    "dividendoMensal": "R$ 0,192",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "16.00",
+      "dividendoMensalPorUnidade": "0.19200",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "BNCO4",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-26",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Federal — INADIMPLÊNCIA RURAL",
+    "narrativa": "Preocupações com a carteira rural do Banco Federal elevaram a percepção de risco. O papel caiu mais do que os fundamentos justificam. Qualquer jogador pode comprar:",
+    "destaque": "BFED3 A R$ 18,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 18,50",
+    "dividendoMensal": "R$ 0,1295",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "18.50",
+      "dividendoMensalPorUnidade": "0.12950",
+      "dyMensalPercentual": "0.700"
+    },
+    "ticker": "BFED3",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-27",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "Banco Ibérico — PROVISÕES ELEVADAS",
+    "narrativa": "O Banco Ibérico aumentou as provisões preventivas, reduzindo o lucro trimestral. O mercado puniu o papel além do necessário. Qualquer jogador pode comprar:",
+    "destaque": "IBER11 A R$ 26,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 26,00",
+    "dividendoMensal": "R$ 0,26",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "26.00",
+      "dividendoMensalPorUnidade": "0.26000",
+      "dyMensalPercentual": "1.000"
+    },
+    "ticker": "IBER11",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-28",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "TPRS4 — MACRO ADVERSO",
+    "narrativa": "O cenário macro desfavorável (câmbio e juros) derrubou os ativos de concessão. A TorresPower tem receita indexada e blindada de curto prazo. Qualquer jogador pode comprar:",
+    "destaque": "TPRS4 A R$ 22,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 22,00",
+    "dividendoMensal": "R$ 0,264",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "22.00",
+      "dividendoMensalPorUnidade": "0.26400",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "TPRS4",
+    "sector": "eletricas"
+  },
+  {
+    "id": "FAT-29",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "COMBUSTBRAS — MARGENS PRESSIONADAS",
+    "narrativa": "Dados de margem abaixo do esperado no trimestre levaram o mercado a punir a CombustBras. A posição de caixa segue robusta para sustentar dividendos. Qualquer jogador pode comprar:",
+    "destaque": "COMB3 A R$ 19,80",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 19,80",
+    "dividendoMensal": "R$ 0,2376",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "19.80",
+      "dividendoMensalPorUnidade": "0.23760",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "COMB3",
+    "sector": "commodities"
+  },
+  {
+    "id": "FAT-30",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE",
+    "titulo": "UNIBANK — SELIC ALTA PENALIZA",
+    "narrativa": "A elevação inesperada da Selic gerou rotação para renda fixa e saída dos bancões. O UniBank mantém ROE de 23% — um dos maiores do mundo entre bancos. Qualquer jogador pode comprar:",
+    "destaque": "UNIB4 A R$ 35,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 35,00",
+    "dividendoMensal": "R$ 0,42",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "35.00",
+      "dividendoMensalPorUnidade": "0.42000",
+      "dyMensalPercentual": "1.200"
+    },
+    "ticker": "UNIB4",
+    "sector": "bancos"
+  },
+  {
+    "id": "FAT-31",
+    "category": "fatos",
+    "tag": "RECEITA EXTRA",
+    "titulo": "HERANÇA — IMÓVEL RECEBIDO",
+    "narrativa": "Você acaba de receber uma herança de família. Trata-se de um imóvel avaliado em R$ 750.000,00. Após negociação rápida, você vendeu por R$ 600.000,00.",
+    "destaque": "+ R$ 600.000,00",
+    "observacao": "Receba do banco e atualize seu demonstrativo financeiro.",
+    "alcance": "Todos os jogadores presentes"
+  },
+  {
+    "id": "FAT-32",
+    "category": "fatos",
+    "tag": "RECEITA EXTRA",
+    "titulo": "PROCESSO TRABALHISTA GANHO",
+    "narrativa": "Você moveu um processo trabalhista contra seu ex-empregador e ganhou na Justiça. O valor líquido após honorários advocatícios foi de R$ 350.000,00.",
+    "destaque": "+ R$ 350.000,00",
+    "observacao": "Receba do banco e atualize seu demonstrativo financeiro.",
+    "alcance": "Todos os jogadores presentes"
+  },
+  {
+    "id": "FAT-33",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGP11 — MEDO SEM FUNDAMENTO",
+    "narrativa": "Notícias sobre aumento de vacância no setor logístico geraram venda indiscriminada. Nesta carta, LOGP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGP11 A R$ 98,30",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 98,30",
+    "dividendoMensal": "R$ 1,1796",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "98.30",
+      "dividendoMensalPorUnidade": "1.17960",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "LOGP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-34",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GRDM11 — QUEDA INJUSTIFICADA",
+    "narrativa": "Rumores sobre renegociação de contratos no setor de varejo assustaram cotistas. Nesta carta, GRDM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GRDM11 A R$ 8,28",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 8,28",
+    "dividendoMensal": "R$ 0,0828",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "8.28",
+      "dividendoMensalPorUnidade": "0.08280",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "GRDM11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-35",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GALP11 — PÁNICO NO SETOR",
+    "narrativa": "A alta dos juros gerou pânico generalizado em fundos de tijolo. Nesta carta, GALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GALP11 A R$ 9,64",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 9,64",
+    "dividendoMensal": "R$ 0,06748",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "9.64",
+      "dividendoMensalPorUnidade": "0.06748",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "GALP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-36",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "HOSP11 — SETOR DE SAÚDE INCOMPREENDIDO",
+    "narrativa": "Receio sobre inadimplência de operadoras de saúde derrubou FIIs do setor. Nesta carta, HOSP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "HOSP11 A R$ 252,93",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 252,93",
+    "dividendoMensal": "R$ 3,03516",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "252.93",
+      "dividendoMensalPorUnidade": "3.03516",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "HOSP11",
+    "sector": "hospital",
+    "segmento": "HOSPITAL"
+  },
+  {
+    "id": "FAT-37",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGM11 — LOGÍSTICA SOB PRESSÃO",
+    "narrativa": "Preocupações com o e-commerce pós-pandemia reduziram o apetite por FIIs logísticos. Nesta carta, LOGM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGM11 A R$ 141,56",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 141,56",
+    "dividendoMensal": "R$ 0,99092",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "141.56",
+      "dividendoMensalPorUnidade": "0.99092",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "LOGM11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-38",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "TERR11 — JURO ALTO PENALIZA",
+    "narrativa": "A Selic elevada gerou rotação da renda variável para renda fixa, punindo FIIs indiscriminadamente. Nesta carta, TERR11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "TERR11 A R$ 88,80",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 88,80",
+    "dividendoMensal": "R$ 1,0656",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "88.80",
+      "dividendoMensalPorUnidade": "1.06560",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "TERR11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-39",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "AGRI11 — VENDA TÉCNICA EXAGERADA",
+    "narrativa": "Liquidação de posições por fundos de gestão ativa gerou queda técnica sem relação com os fundamentos. Nesta carta, AGRI11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "AGRI11 A R$ 86,76",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 86,76",
+    "dividendoMensal": "R$ 0,60732",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "86.76",
+      "dividendoMensalPorUnidade": "0.60732",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "AGRI11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-40",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "VARE11 — DESCONTO EXCESSIVO",
+    "narrativa": "Temores sobre renegociação de aluguéis em imóveis comerciais afastaram cotistas do VarejoFund FII. Nesta carta, VARE11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "VARE11 A R$ 90,51",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 90,51",
+    "dividendoMensal": "R$ 1,08612",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "90.51",
+      "dividendoMensalPorUnidade": "1.08612",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "VARE11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-41",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "MALP11 — SHOPPINGS NO RADAR",
+    "narrativa": "Dados de inadimplência do consumidor geraram receio sobre shoppings centers. Nesta carta, MALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "MALP11 A R$ 98,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 98,50",
+    "dividendoMensal": "R$ 0,6895",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "98.50",
+      "dividendoMensalPorUnidade": "0.68950",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "MALP11",
+    "sector": "shoppings",
+    "segmento": "SHOPPINGS"
+  },
+  {
+    "id": "FAT-42",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGP11 — P/VP DESCONTADO",
+    "narrativa": "Liquidez reduzida no secundário pressionou cotas do LogPrime FII. Nesta carta, LOGP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGP11 A R$ 99,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 99,50",
+    "dividendoMensal": "R$ 1,194",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "99.50",
+      "dividendoMensalPorUnidade": "1.19400",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "LOGP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-43",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGP11 — DESCONTO NO SECUNDÁRIO",
+    "narrativa": "Fundo institucional liquidou LOGP11 gerando pressão vendedora pontual. Nesta carta, LOGP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGP11 A R$ 100,20",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 100,20",
+    "dividendoMensal": "R$ 1,2024",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "100.20",
+      "dividendoMensalPorUnidade": "1.20240",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "LOGP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-44",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GRDM11 — TRIPLE NET COM DESCONTO",
+    "narrativa": "Incerteza sobre varejo fez cotistas saírem sem critério. Nesta carta, GRDM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GRDM11 A R$ 8,35",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 8,35",
+    "dividendoMensal": "R$ 0,05845",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "8.35",
+      "dividendoMensalPorUnidade": "0.05845",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "GRDM11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-45",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GRDM11 — INQUILINO SÓLIDO, COTA BARATA",
+    "narrativa": "Rotação setorial deixou Guardian Mix FII com cotação abaixo do patrimônio. Nesta carta, GRDM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GRDM11 A R$ 8,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 8,50",
+    "dividendoMensal": "R$ 0,102",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "8.50",
+      "dividendoMensalPorUnidade": "0.10200",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "GRDM11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-46",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GALP11 — IMÓVEL PRIME DESCONTADO",
+    "narrativa": "Alta dos juros comprimiu múltiplos de FIIs de tijolo. Nesta carta, GALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GALP11 A R$ 9,80",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 9,80",
+    "dividendoMensal": "R$ 0,098",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "9.80",
+      "dividendoMensalPorUnidade": "0.09800",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "GALP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-47",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "GALP11 — JANELA DE ENTRADA",
+    "narrativa": "Resgate de PFs pressionou o Galpão Renda FII. Nesta carta, GALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "GALP11 A R$ 9,90",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 9,90",
+    "dividendoMensal": "R$ 0,099",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "9.90",
+      "dividendoMensalPorUnidade": "0.09900",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "GALP11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-48",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "HOSP11 — SAÚDE COM DESCONTO",
+    "narrativa": "Temores macro afetaram todos os FIIs de tijolo, inclusive o HospRenda FII. Nesta carta, HOSP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "HOSP11 A R$ 260,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 260,00",
+    "dividendoMensal": "R$ 2,60",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "260.00",
+      "dividendoMensalPorUnidade": "2.60000",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "HOSP11",
+    "sector": "hospital",
+    "segmento": "HOSPITAL"
+  },
+  {
+    "id": "FAT-49",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "HOSP11 — RENDA HOSPITALAR BLINDADA",
+    "narrativa": "Saída de institucionais criou desconto temporário. Nesta carta, HOSP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "HOSP11 A R$ 265,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 265,00",
+    "dividendoMensal": "R$ 1,855",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "265.00",
+      "dividendoMensalPorUnidade": "1.85500",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "HOSP11",
+    "sector": "hospital",
+    "segmento": "HOSPITAL"
+  },
+  {
+    "id": "FAT-50",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGM11 — LOGÍSTICA PREMIUM BARATA",
+    "narrativa": "Rumores de excesso de oferta de galpões pressionaram o LogMaster FII. Nesta carta, LOGM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGM11 A R$ 143,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 143,00",
+    "dividendoMensal": "R$ 1,716",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "143.00",
+      "dividendoMensalPorUnidade": "1.71600",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "LOGM11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-51",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "LOGM11 — MAIOR FII LOG. EM DESCONTO",
+    "narrativa": "Rebalanceamento de índices forçou vendas do LOGM11 abaixo do NAV. Nesta carta, LOGM11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "LOGM11 A R$ 145,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 145,00",
+    "dividendoMensal": "R$ 1,45",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "145.00",
+      "dividendoMensalPorUnidade": "1.45000",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "LOGM11",
+    "sector": "logistica",
+    "segmento": "LOGÍSTICA"
+  },
+  {
+    "id": "FAT-52",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "TERR11 — CRI AGRO COM DESCONTO",
+    "narrativa": "Liquidação técnica pressionou TERR11 abaixo do valor da carteira de CRIs. Nesta carta, TERR11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "TERR11 A R$ 89,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 89,50",
+    "dividendoMensal": "R$ 1,074",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "89.50",
+      "dividendoMensalPorUnidade": "1.07400",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "TERR11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-53",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "TERR11 — INADIMPLÊNCIA ZERO, COTA BARATA",
+    "narrativa": "CRIs indexados ao IPCA+spread venderam abaixo do NAV por pressão técnica. Nesta carta, TERR11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "TERR11 A R$ 90,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 90,00",
+    "dividendoMensal": "R$ 0,90",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "90.00",
+      "dividendoMensalPorUnidade": "0.90000",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "TERR11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-54",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "AGRI11 — CRI DE QUALIDADE EM OFERTA",
+    "narrativa": "Resgate de cotistas gerou pressão no AgroCred FII. Nesta carta, AGRI11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "AGRI11 A R$ 87,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 87,50",
+    "dividendoMensal": "R$ 1,05",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "87.50",
+      "dividendoMensalPorUnidade": "1.05000",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "AGRI11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-55",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "AGRI11 — DY ACIMA DO CDI COM DESCONTO",
+    "narrativa": "Flight to quality levou investidores ao Tesouro. Nesta carta, AGRI11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "AGRI11 A R$ 88,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 88,00",
+    "dividendoMensal": "R$ 1,056",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "88.00",
+      "dividendoMensalPorUnidade": "1.05600",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "AGRI11",
+    "sector": "agro",
+    "segmento": "AGRO"
+  },
+  {
+    "id": "FAT-56",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "VARE11 — VAREJO ESSENCIAL EM DESCONTO",
+    "narrativa": "Receios sobre consumo afetaram FIIs de varejo. Nesta carta, VARE11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "VARE11 A R$ 92,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 92,00",
+    "dividendoMensal": "R$ 0,92",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "92.00",
+      "dividendoMensalPorUnidade": "0.92000",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "VARE11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-57",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "VARE11 — CONTRATO ATÍPICO, DESCONTO TÍPICO",
+    "narrativa": "Ironia do mercado: VARE11 tem o modelo contratual mais defensivo do setor e negocia com desconto. Nesta carta, VARE11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "VARE11 A R$ 93,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 93,50",
+    "dividendoMensal": "R$ 0,935",
+    "dyMensal": "1,00% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "93.50",
+      "dividendoMensalPorUnidade": "0.93500",
+      "dyMensalPercentual": "1.000"
+    },
+    "revised": true,
+    "ticker": "VARE11",
+    "sector": "hibrido",
+    "segmento": "HÍBRIDO"
+  },
+  {
+    "id": "FAT-58",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "MALP11 — SHOPPING PREMIUM DESCONTADO",
+    "narrativa": "Pânico com inadimplência do consumidor derrubou FIIs de shopping. Nesta carta, MALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "MALP11 A R$ 99,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 99,00",
+    "dividendoMensal": "R$ 1,188",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "99.00",
+      "dividendoMensalPorUnidade": "1.18800",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "MALP11",
+    "sector": "shoppings",
+    "segmento": "SHOPPINGS"
+  },
+  {
+    "id": "FAT-59",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "MALP11 — RECUPERAÇÃO DO VAREJO",
+    "narrativa": "Temporada fraca assustou investidores. Nesta carta, MALP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "MALP11 A R$ 100,50",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 100,50",
+    "dividendoMensal": "R$ 0,7035",
+    "dyMensal": "0,70% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "100.50",
+      "dividendoMensalPorUnidade": "0.70350",
+      "dyMensalPercentual": "0.700"
+    },
+    "revised": true,
+    "ticker": "MALP11",
+    "sector": "shoppings",
+    "segmento": "SHOPPINGS"
+  },
+  {
+    "id": "FAT-60",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "SHOP11 — MALLS COM DESCONTO",
+    "narrativa": "Revisão negativa do consumo fez cotistas saírem do ShopCenter FII. Nesta carta, SHOP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "SHOP11 A R$ 80,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 80,00",
+    "dividendoMensal": "R$ 0,96",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "80.00",
+      "dividendoMensalPorUnidade": "0.96000",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "SHOP11",
+    "sector": "shoppings",
+    "segmento": "SHOPPINGS"
+  },
+  {
+    "id": "FAT-61",
+    "category": "fatos",
+    "tag": "OPORTUNIDADE · FII",
+    "titulo": "SHOP11 — SHOPCENTER ABAIXO DO PATRIMÔNIO",
+    "narrativa": "Saída técnica de FOFs pressionou SHOP11 abaixo do NAV. Nesta carta, SHOP11 está disponível para compra pelo preço indicado. Cada jogador decide se deseja investir.",
+    "destaque": "SHOP11 A R$ 82,00",
+    "observacao": "Cotação e estimativa mensal recorrente desta carta passam a valer para todos. O aplicativo atualiza a renda da posição inteira e calcula o preço médio de cada compra. DY não é garantia de rendimento.",
+    "alcance": "Mercado compartilhado",
+    "precoOportunidade": "R$ 82,00",
+    "dividendoMensal": "R$ 0,984",
+    "dyMensal": "1,20% a.m.",
+    "regraDividendo": "Estimativa mensal equivalente de proventos recorrentes; substitui a estimativa vigente para toda a posição do ativo.",
+    "baseNumerica": {
+      "preco": "82.00",
+      "dividendoMensalPorUnidade": "0.98400",
+      "dyMensalPercentual": "1.200"
+    },
+    "revised": true,
+    "ticker": "SHOP11",
+    "sector": "shoppings",
+    "segmento": "SHOPPINGS"
+  },
+  {
+    "id": "INI-01",
+    "category": "inicio",
+    "titulo": "Início da partida",
+    "narrativa": "Cada jogador recebe uma vez o fluxo de caixa calculado para sua profissão.",
+    "destaque": "Fluxo de caixa da mesa",
+    "observacao": "Recebimento inicial separado da passagem ou parada na casa Pagamento."
+  },
+  {
+    "id": "FER-01",
+    "category": "ferias",
+    "titulo": "Férias",
+    "narrativa": "Receba o valor de férias indicado na ficha da profissão de cada jogador presente.",
+    "destaque": "Férias da profissão",
+    "observacao": "Receba apenas ao parar nesta casa, uma vez por visita. O dinheiro entra no caixa."
+  },
+  {
+    "id": "PAG-01",
+    "category": "pagamento",
+    "titulo": "Dia de pagamento",
+    "narrativa": "Ao passar ou cair na casa Pagamento, receba o fluxo de caixa atual de cada jogador presente.",
+    "destaque": "Renda total − despesas totais",
+    "observacao": "Pagamento representa um mês financeiro e ocorre ao passar ou parar, uma vez por passagem."
+  },
+  {
+    "id": "ABO-01",
+    "category": "abono",
+    "titulo": "Abono",
+    "narrativa": "Receba o valor de abono indicado na ficha da profissão de cada jogador presente.",
+    "destaque": "Abono da profissão",
+    "observacao": "Receba apenas ao parar nesta casa, uma vez por visita. O dinheiro entra no caixa."
+  },
+  {
+    "id": "COR-01",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE SISTÊMICA GLOBAL (2008)",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "MERCADO —30%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -30
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-02",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "QUEBRA DE INSTITUIÇÃO FINANCEIRA",
+    "narrativa": "Ativos dos setores BANCOS. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "BANCOS —25%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        -25
+      ],
+      "incomeImpact": "earnings",
+      "sectors": [
+        "bancos"
+      ]
+    }
+  },
+  {
+    "id": "COR-03",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE DE LIQUIDEZ",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "MERCADO —15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -15
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-04",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "PÂNICO GENERALIZADO",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO —20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -20
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-05",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "PANDEMIA GLOBAL",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "MERCADO —25%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -25
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-06",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "LOCKDOWN ECONÔMICO",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "AÇÕES —20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -20
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-07",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "INSTABILIDADE POLÍTICA",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA —18%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -18
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-08",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "ESCÂNDALO POLÍTICO",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA —10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -10
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-09",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CONFLITO GEOPOLÍTICO",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO —15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -15
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-10",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "APERTO MONETÁRIO",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "AÇÕES —12%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -12
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-11",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "RECESSÃO TÉCNICA",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "MERCADO —14%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -14
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-12",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE CAMBIAL",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA —16%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -16
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-13",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "INFLAÇÃO DESCONTROLADA",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "AÇÕES —13%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -13
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-14",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE DE ENERGIA",
+    "narrativa": "Ativos dos setores ELÉTRICAS. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "ELÉTRICAS —17%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        -17
+      ],
+      "incomeImpact": "earnings",
+      "sectors": [
+        "eletricas"
+      ]
+    }
+  },
+  {
+    "id": "COR-15",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "COLAPSO IMOBILIÁRIO",
+    "narrativa": "Todos os FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "FIIS —22%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "funds",
+      "percentages": [
+        -22
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-16",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "DERRETIMENTO DE COMMODITIES",
+    "narrativa": "Ativos dos setores COMMODITIES. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "COMMODITIES —20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        -20
+      ],
+      "incomeImpact": "earnings",
+      "sectors": [
+        "commodities"
+      ]
+    }
+  },
+  {
+    "id": "COR-17",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE FISCAL",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "BOLSA —19%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -19
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-18",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "RESTRIÇÃO DE CRÉDITO ÀS EMPRESAS",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "AÇÕES —23%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -23
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-19",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "CRISE BANCÁRIA REGIONAL",
+    "narrativa": "Ativos dos setores BANCOS. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "BANCOS —21%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        -21
+      ],
+      "incomeImpact": "earnings",
+      "sectors": [
+        "bancos"
+      ]
+    }
+  },
+  {
+    "id": "COR-20",
+    "category": "coringa",
+    "tag": "CRISE",
+    "titulo": "ATRASO EM PROJETOS DE ENERGIA",
+    "narrativa": "Ativos dos setores ELÉTRICAS. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "ELÉTRICAS —35%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        -35
+      ],
+      "incomeImpact": "earnings",
+      "sectors": [
+        "eletricas"
+      ]
+    }
+  },
+  {
+    "id": "COR-21",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "EXPANSÃO ECONÔMICA ACELERADA",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO +15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        15
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-22",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "JUROS BAIXOS",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "AÇÕES +12%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        12
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-23",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "EUFORIA GLOBAL",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO +20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        20
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-24",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "ENTRADA DE CAPITAL EXTERNO",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA +10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        10
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-25",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "MÁXIMAS HISTÓRICAS",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO +8%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        8
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-26",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "SUPERCICLO DE COMMODITIES",
+    "narrativa": "Ativos dos setores COMMODITIES. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "COMMODITIES +20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        20
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "commodities"
+      ]
+    }
+  },
+  {
+    "id": "COR-27",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "RESULTADOS BANCÁRIOS FORTES",
+    "narrativa": "Ativos dos setores BANCOS. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BANCOS +15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        15
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "bancos"
+      ]
+    }
+  },
+  {
+    "id": "COR-28",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "PROGRAMA DE EFICIÊNCIA SETORIAL",
+    "narrativa": "Ativos dos setores BANCOS, COMMODITIES. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BANCOS E COMMODITIES +18%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        18
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "bancos",
+        "commodities"
+      ]
+    }
+  },
+  {
+    "id": "COR-29",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "REFORMAS ESTRUTURAIS APROVADAS",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA +14%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        14
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-30",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "IPO BILIONÁRIO",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO +11%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        11
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-31",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "CORTE DE JUROS SURPRESA",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "AÇÕES +13%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        13
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-32",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "BOOM DE DIVIDENDOS",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "FIIS E AÇÕES +10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        10
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-33",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "CRESCIMENTO DO CRÉDITO",
+    "narrativa": "Ativos dos setores BANCOS. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BANCOS +16%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        16
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "bancos"
+      ]
+    }
+  },
+  {
+    "id": "COR-34",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "VALORIZAÇÃO DO REAL",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA +9%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        9
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-35",
+    "category": "coringa",
+    "tag": "EUFORIA",
+    "titulo": "EXPANSÃO DOS INVESTIMENTOS EM ENERGIA",
+    "narrativa": "Ativos dos setores ELÉTRICAS. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "ELÉTRICAS +25%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        25
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "eletricas"
+      ]
+    }
+  },
+  {
+    "id": "COR-36",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "VOLATILIDADE ELEVADA",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO ±10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -10,
+        10
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-37",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "RESULTADOS CORPORATIVOS SURPRESA",
+    "narrativa": "Um único ativo escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "1 ATIVO ±15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "single",
+      "percentages": [
+        -15,
+        15
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-38",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "DADOS DE EMPREGO SURPREENDENTES",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "MERCADO ±8%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -8,
+        8
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-39",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "DECISÃO DO BANCO CENTRAL",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "AÇÕES ±12%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -12,
+        12
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-40",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "NOTÍCIA FALSA (FAKE NEWS)",
+    "narrativa": "Um único ativo escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "1 ATIVO ±20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "single",
+      "percentages": [
+        -20,
+        20
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-41",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "ASSEMBLEIA DE ACIONISTAS",
+    "narrativa": "Um único ativo escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "1 ATIVO ±10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "single",
+      "percentages": [
+        -10,
+        10
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-42",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "MUDANÇA REGULATÓRIA",
+    "narrativa": "Ativos de um único setor escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "SETOR ±14%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sector",
+      "percentages": [
+        -14,
+        14
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-43",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "ELEIÇÕES E MERCADO",
+    "narrativa": "Todas as ações. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "BOLSA ±11%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "stocks",
+      "percentages": [
+        -11,
+        11
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-44",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "REBAIXAMENTO DE RATING",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor.",
+    "destaque": "MERCADO —9% OU —15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. Em quedas, o cenário também reduz a estimativa de proventos conforme a sensibilidade do setor. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -9,
+        -15
+      ],
+      "incomeImpact": "earnings"
+    }
+  },
+  {
+    "id": "COR-45",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "ROTAÇÃO SETORIAL",
+    "narrativa": "Ativos de um único setor escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "SETORES ±12%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sector",
+      "percentages": [
+        -12,
+        12
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-46",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "ALTA DO DÓLAR — EXPORTADORAS",
+    "narrativa": "Ativos dos setores COMMODITIES. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "COMMODITIES +10%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "sectors",
+      "percentages": [
+        10
+      ],
+      "incomeImpact": "sentiment",
+      "sectors": [
+        "commodities"
+      ]
+    }
+  },
+  {
+    "id": "COR-47",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "LIQUIDAÇÃO FORÇADA DE FUNDOS",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "ATIVOS ESPECÍFICOS —15%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -15
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-48",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "MUDANÇA DE CÂMBIO BRUSCA",
+    "narrativa": "Todas as ações e FIIs. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "CÂMBIO ±13%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "all",
+      "percentages": [
+        -13,
+        13
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "COR-49",
+    "category": "coringa",
+    "tag": "VOLATILIDADE",
+    "titulo": "RUMOR DE OPERAÇÃO POLICIAL",
+    "narrativa": "Um único ativo escolhido pelo apresentador. Aplique a variação indicada sobre a cotação vigente do jogo. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas.",
+    "destaque": "1 ATIVO —20%",
+    "observacao": "A cotação é compartilhada e independe do preço médio individual. O evento altera a cotação; a estimativa de proventos é mantida, salvo revisão de calibragem em situações extremas. Confira os efeitos efetivos após liberar. A compra é opcional; venda pela cotação vigente no demonstrativo.",
+    "alcance": "Mercado compartilhado",
+    "marketRule": {
+      "scope": "single",
+      "percentages": [
+        -20
+      ],
+      "incomeImpact": "sentiment"
+    }
+  },
+  {
+    "id": "AUD-01",
+    "category": "auditoria",
+    "tag": "CONFERÊNCIA",
+    "titulo": "AUDITORIA DO DEMONSTRATIVO",
+    "narrativa": "Confira como suas decisões mudaram sua renda passiva, suas despesas e seu fluxo de caixa. Compare com o início na aba Evolução.",
+    "destaque": "SEUS ATIVOS JÁ PAGAM SUAS DESPESAS?",
+    "observacao": "Conferência educativa sem multa ou movimentação automática de dinheiro.",
+    "alcance": "Todos os jogadores presentes"
+  }
+]
